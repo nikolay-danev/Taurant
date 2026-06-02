@@ -1,0 +1,22 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --gold: #F5A623;
+  --gold-dim: #c47f0f;
+  --dark:  #0c0c0c;
+  --dark2: #141414;
+  --dark3: #1a1a1a;
+  --dark4: #222222;
+  --text:  #ede9e0;
+  --muted: #6b6b6b;
+  --border: rgba(245,166,35,0.13);
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-ui: 'Montserrat', sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--dark); color: var(--text); font-family: var(--font-display); }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(245,166,35,0.2); border-radius: 2px; }
